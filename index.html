@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Power Consumption Monitoring System</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>⚡ Smart Power Consumption Monitoring System</h1>
+  <img src="https://media.istockphoto.com/id/1561104545/photo/green-energy-in-full-development-increase-in-electricity-prices-on-the-world-market.jpg?s=612x612&w=0&k=20&c=j_PkXGQwdfYWGvAb9pPvAgC5aM-c_O4m-Iml2fWSmoU=" alt="description of power">
+    <div class="container">
+
+        <div class="card">
+            <h2>Voltage</h2>
+            <p id="voltage">230 V</p>
+        </div>
+
+        <div class="card">
+            <h2>Current</h2>
+            <p id="current">0 A</p>
+        </div>
+
+        <div class="card">
+            <h2>Power</h2>
+            <p id="power">0 W</p>
+        </div>
+
+        <div class="card">
+            <h2>Energy</h2>
+            <p id="energy">0 kWh</p>
+        </div>
+
+    </div>
+
+    <div class="input-section">
+
+        <h2>Monitor Device</h2>
+
+        <select id="device">
+            <option>Fan</option>
+            <option>TV</option>
+            <option>Fridge</option>
+            <option>Computer</option>
+            <option>AC</option>
+        </select>
+
+        <input type="number"
+               id="inputCurrent"
+               placeholder="Enter Current (A)">
+
+        <button onclick="calculatePower()">
+            Calculate
+        </button>
+
+        <h3 id="alert"></h3>
+
+    </div>
+
+    <h2>Connected Devices</h2>
+
+    <table>
+        <tr>
+            <th>Device</th>
+            <th>Estimated Power</th>
+        </tr>
+
+        <tr>
+            <td>Fan</td>
+            <td>75 W</td>
+        </tr>
+
+        <tr>
+            <td>TV</td>
+            <td>120 W</td>
+        </tr>
+
+        <tr>
+            <td>Fridge</td>
+            <td>250 W</td>
+        </tr>
+
+        <tr>
+            <td>Computer</td>
+            <td>300 W</td>
+        </tr>
+
+        <tr>
+            <td>AC</td>
+            <td>1500 W</td>
+        </tr>
+
+    </table>
+
+    <div class="graph-box">
+        <h2>Power Usage History</h2>
+        <canvas id="powerChart"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
